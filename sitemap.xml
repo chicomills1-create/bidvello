@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bidvello.com/</loc></url>
+  <url><loc>https://bidvello.com/sam-gov-bid-monitoring/</loc></url>
+  <url><loc>https://bidvello.com/set-aside-contracts-sam-gov/</loc></url>
+  <url><loc>https://bidvello.com/naics-psc-codes-bid-alerts/</loc></url>
   <url><loc>https://bidvello.com/legal.html</loc></url>
   <url><loc>https://bidvello.com/workspace.html</loc></url>
 </urlset>
